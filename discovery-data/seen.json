@@ -104,6 +104,12 @@
       "last_seen": "2026-09-07T18:15:21+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:2386542c1ed66216f66e": {
+      "candidate_id": "lookout:532c17f072831ce0bc13",
+      "first_seen": "2026-12-01T03:48:39+00:00",
+      "last_seen": "2026-12-01T03:48:39+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:2c1425132f784237543d": {
       "candidate_id": "cl:11008401",
       "first_seen": "2026-10-02T18:23:05+00:00",
@@ -126,6 +132,12 @@
       "candidate_id": "tn-ag-op:opinion-no-26-06",
       "first_seen": "2026-09-07T18:15:26+00:00",
       "last_seen": "2026-09-07T18:15:26+00:00",
+      "status": "fingerprint-alias"
+    },
+    "fp:37b39097ec3415cd98fd": {
+      "candidate_id": "lookout:5e74b1fbf8a046b1fdf7",
+      "first_seen": "2026-12-01T03:48:35+00:00",
+      "last_seen": "2026-12-01T03:48:35+00:00",
       "status": "fingerprint-alias"
     },
     "fp:41b75843c0e94617ee8f": {
@@ -282,6 +294,12 @@
       "candidate_id": "tn-ga:114:SB0404",
       "first_seen": "2026-09-06T16:13:46+00:00",
       "last_seen": "2026-09-06T16:13:46+00:00",
+      "status": "fingerprint-alias"
+    },
+    "fp:a05e95eb76f390647ae6": {
+      "candidate_id": "lookout:41337a852f0013bea15b",
+      "first_seen": "2026-12-01T03:48:31+00:00",
+      "last_seen": "2026-12-01T03:48:31+00:00",
       "status": "fingerprint-alias"
     },
     "fp:a091c8a5935bd3c0757f": {
@@ -528,6 +546,19 @@
       "title": "Trump pressed states for info on millions of voters in the midterms. It\u2019s mostly failed.",
       "url": "https://tennesseelookout.com/2026/10/13/repub/trump-pressed-states-for-info-on-millions-of-voters-in-the-midterms-its-mostly-failed"
     },
+    "lookout:41337a852f0013bea15b": {
+      "candidate_id": "lookout:41337a852f0013bea15b",
+      "composite": 0.28,
+      "content_fingerprint": "a05e95eb76f390647ae6",
+      "first_seen": "2026-12-01T03:48:31+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-01T03:48:31+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "Veterans\u2019 abortion restrictions likely to stay in place for months as lawsuit timeline stretches",
+      "url": "https://tennesseelookout.com/2026/11/30/repub/veterans-abortion-restrictions-likely-to-stay-in-place-for-months-as-lawsuit-timeline-stretches"
+    },
     "lookout:41afa803fb626bae2967": {
       "candidate_id": "lookout:41afa803fb626bae2967",
       "composite": 0.385,
@@ -540,6 +571,19 @@
       "suggested_action": "WATCH",
       "title": "How 9/11 changed the way America surveils its citizens",
       "url": "https://tennesseelookout.com/2026/09/11/repub/how-9-11-changed-the-way-america-surveils-its-citizens"
+    },
+    "lookout:532c17f072831ce0bc13": {
+      "candidate_id": "lookout:532c17f072831ce0bc13",
+      "composite": 0.215,
+      "content_fingerprint": "2386542c1ed66216f66e",
+      "first_seen": "2026-12-01T03:48:39+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-01T03:48:39+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "US economy heats up on AI investment, consumer spending",
+      "url": "https://tennesseelookout.com/2026/11/30/repub/us-economy-heats-up-on-ai-investment-consumer-spending"
     },
     "lookout:55728b3d51a97801ebe1": {
       "candidate_id": "lookout:55728b3d51a97801ebe1",
@@ -566,6 +610,19 @@
       "suggested_action": "WATCH",
       "title": "Republican TN state senator spurns party, backs independent candidate Hatley",
       "url": "https://tennesseelookout.com/2026/10/05/republican-tn-state-senator-spurns-party-backs-independent-candidate-hatley"
+    },
+    "lookout:5e74b1fbf8a046b1fdf7": {
+      "candidate_id": "lookout:5e74b1fbf8a046b1fdf7",
+      "composite": 0.6,
+      "content_fingerprint": "37b39097ec3415cd98fd",
+      "first_seen": "2026-12-01T03:48:35+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-01T03:48:35+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "4,300 refugees, asylum seekers cut from TennCare",
+      "url": "https://tennesseelookout.com/2026/11/30/4300-refugees-asylum-seekers-cut-from-tenncare"
     },
     "lookout:6dabef06787ad0254d5c": {
       "candidate_id": "lookout:6dabef06787ad0254d5c",
@@ -1439,6 +1496,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-11-29T21:16:20+00:00",
+  "updated_at": "2026-12-01T03:48:39+00:00",
   "version": 1
 }
