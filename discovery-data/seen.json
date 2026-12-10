@@ -410,6 +410,12 @@
       "last_seen": "2026-09-30T18:26:18+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:d909731af1a9cfc39fdd": {
+      "candidate_id": "tn-ga:114:HB0035",
+      "first_seen": "2026-12-10T04:04:47+00:00",
+      "last_seen": "2026-12-10T04:04:47+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:de32e3416faad29f0c4b": {
       "candidate_id": "tn-ga:114:SB1261",
       "first_seen": "2026-09-05T16:18:13+00:00",
@@ -974,6 +980,19 @@
       "title": "HB0001: Damages - As introduced, creates a statutory damage award of $1 million to a patient or other wrongful death beneficiary if the patient or other wrongful death beneficiary proves by a preponderance of the evidence that a defendant s",
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0001&ga=115"
     },
+    "tn-ga:114:HB0035": {
+      "candidate_id": "tn-ga:114:HB0035",
+      "composite": 0.555,
+      "content_fingerprint": "d909731af1a9cfc39fdd",
+      "first_seen": "2026-12-10T04:04:47+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-10T04:04:47+00:00",
+      "source_id": "general-assembly",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "HB0035: Taxes, Sales - As introduced, requires dealers of abortion-inducing drugs with no physical presence in this state to register with the department of revenue to collect and remit sales and use tax if the dealer makes any sale in any ",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0035&ga=115"
+    },
     "tn-ga:114:HB0061": {
       "candidate_id": "tn-ga:114:HB0061",
       "composite": 0.52,
@@ -1534,6 +1553,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-09T00:02:34+00:00",
+  "updated_at": "2026-12-10T04:04:47+00:00",
   "version": 1
 }
