@@ -182,6 +182,12 @@
       "last_seen": "2026-09-05T16:16:46+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:52d6159ebd26decbf0f9": {
+      "candidate_id": "tn-ga:114:HB0035",
+      "first_seen": "2026-12-11T06:33:25+00:00",
+      "last_seen": "2026-12-11T06:33:25+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:5582604480529560914d": {
       "candidate_id": "tn-ga:114:SB0345",
       "first_seen": "2026-09-06T16:15:12+00:00",
@@ -982,11 +988,11 @@
     },
     "tn-ga:114:HB0035": {
       "candidate_id": "tn-ga:114:HB0035",
-      "composite": 0.555,
-      "content_fingerprint": "d909731af1a9cfc39fdd",
+      "composite": 0.505,
+      "content_fingerprint": "52d6159ebd26decbf0f9",
       "first_seen": "2026-12-10T04:04:47+00:00",
       "issue_number": null,
-      "last_seen": "2026-12-10T04:04:47+00:00",
+      "last_seen": "2026-12-11T06:33:25+00:00",
       "source_id": "general-assembly",
       "status": "below-threshold",
       "suggested_action": "WATCH",
@@ -1553,6 +1559,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-10T04:04:47+00:00",
+  "updated_at": "2026-12-11T06:33:25+00:00",
   "version": 1
 }
