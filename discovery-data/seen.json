@@ -164,6 +164,12 @@
       "last_seen": "2026-09-11T17:00:59+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:491abe26a159a2165b24": {
+      "candidate_id": "lookout:abb0776da2d32bb47b9a",
+      "first_seen": "2026-12-17T18:23:03+00:00",
+      "last_seen": "2026-12-17T18:23:03+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:4a9bc2c1a04dbf7c6cdb": {
       "candidate_id": "lookout:7d0564bf95e5ab2f2901",
       "first_seen": "2026-11-25T22:28:19+00:00",
@@ -470,6 +476,12 @@
       "last_seen": "2026-09-07T18:15:16+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:e6376e3d9f08217e93d3": {
+      "candidate_id": "lookout:d4945ff31750c17e91dc",
+      "first_seen": "2026-12-17T18:23:00+00:00",
+      "last_seen": "2026-12-17T18:23:00+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:e69812e4c30a79a360e5": {
       "candidate_id": "tn-ga:114:SB1799",
       "first_seen": "2026-09-05T16:18:04+00:00",
@@ -771,6 +783,19 @@
       "title": "Democratic-leaning PAC goes after Republican congressional candidate over data centers",
       "url": "https://tennesseelookout.com/2026/09/24/democratic-leaning-pac-goes-after-republican-congressional-candidate-over-data-centers"
     },
+    "lookout:abb0776da2d32bb47b9a": {
+      "candidate_id": "lookout:abb0776da2d32bb47b9a",
+      "composite": 0.4,
+      "content_fingerprint": "491abe26a159a2165b24",
+      "first_seen": "2026-12-17T18:23:03+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-17T18:23:03+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "Beset by cyberattacks, \u2018outgunned\u2019 states brace for an AI crisis",
+      "url": "https://tennesseelookout.com/2026/12/16/repub/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis"
+    },
     "lookout:c68bd5e562ed0bbef2a5": {
       "candidate_id": "lookout:c68bd5e562ed0bbef2a5",
       "composite": 0.26,
@@ -835,6 +860,19 @@
       "suggested_action": "WATCH",
       "title": "Flock surveillance cameras raise constitutional questions, bipartisan US senators say",
       "url": "https://tennesseelookout.com/2026/09/24/repub/flock-surveillance-cameras-raise-constitutional-questions-bipartisan-us-senators-say"
+    },
+    "lookout:d4945ff31750c17e91dc": {
+      "candidate_id": "lookout:d4945ff31750c17e91dc",
+      "composite": 0.915,
+      "content_fingerprint": "e6376e3d9f08217e93d3",
+      "first_seen": "2026-12-17T18:23:00+00:00",
+      "issue_number": 108,
+      "last_seen": "2026-12-17T18:23:00+00:00",
+      "source_id": "lookout",
+      "status": "issue-created",
+      "suggested_action": "NEW ENTRY",
+      "title": "Inside Deloitte\u2019s \u2018Wizard of Oz\u2019 playbook to deploy AI in Tennessee Medicaid",
+      "url": "https://tennesseelookout.com/2026/12/17/inside-deloittes-wizard-of-oz-playbook-to-deploy-ai-in-tennessee-medicaid"
     },
     "lookout:d517654f11233c662ad2": {
       "candidate_id": "lookout:d517654f11233c662ad2",
@@ -1578,6 +1616,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-16T21:41:24+00:00",
+  "updated_at": "2026-12-17T18:23:03+00:00",
   "version": 1
 }
