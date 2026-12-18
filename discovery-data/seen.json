@@ -146,6 +146,18 @@
       "last_seen": "2026-12-01T03:48:35+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:3a3590e44c969bacdb66": {
+      "candidate_id": "lookout:47180f41a71081ac4541",
+      "first_seen": "2026-12-18T18:04:39+00:00",
+      "last_seen": "2026-12-18T18:04:39+00:00",
+      "status": "fingerprint-alias"
+    },
+    "fp:3f89f5c62a8d3aa58c2f": {
+      "candidate_id": "tn-ga:114:HB0042",
+      "first_seen": "2026-12-18T18:04:43+00:00",
+      "last_seen": "2026-12-18T18:04:43+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:41b75843c0e94617ee8f": {
       "candidate_id": "lookout:7adcc753771d74483ce1",
       "first_seen": "2026-11-27T21:56:10+00:00",
@@ -640,6 +652,19 @@
       "title": "How 9/11 changed the way America surveils its citizens",
       "url": "https://tennesseelookout.com/2026/09/11/repub/how-9-11-changed-the-way-america-surveils-its-citizens"
     },
+    "lookout:47180f41a71081ac4541": {
+      "candidate_id": "lookout:47180f41a71081ac4541",
+      "composite": 0.875,
+      "content_fingerprint": "3a3590e44c969bacdb66",
+      "first_seen": "2026-12-18T18:04:39+00:00",
+      "issue_number": 109,
+      "last_seen": "2026-12-18T18:04:39+00:00",
+      "source_id": "lookout",
+      "status": "issue-created",
+      "suggested_action": "NEW ENTRY",
+      "title": "Planned Parenthood, Tennessee AG square off in court",
+      "url": "https://tennesseelookout.com/2026/12/18/planned-parenthood-tennessee-ag-square-off-in-court"
+    },
     "lookout:532c17f072831ce0bc13": {
       "candidate_id": "lookout:532c17f072831ce0bc13",
       "composite": 0.215,
@@ -1045,15 +1070,15 @@
     },
     "tn-ga:114:HB0042": {
       "candidate_id": "tn-ga:114:HB0042",
-      "composite": 0.66,
-      "content_fingerprint": "f5511f21226d0c7c675f",
+      "composite": 0.63,
+      "content_fingerprint": "3f89f5c62a8d3aa58c2f",
       "first_seen": "2026-12-16T21:41:24+00:00",
       "issue_number": null,
-      "last_seen": "2026-12-16T21:41:24+00:00",
+      "last_seen": "2026-12-18T18:04:43+00:00",
       "source_id": "general-assembly",
       "status": "below-threshold",
-      "suggested_action": "WATCH",
-      "title": "HB0042: Abortion - As introduced, prohibits an organization that uses the mail, an express company, or a common carrier to delivery an article, thing, or drug designed, adapted, or intended to produce an elective abortion from operating in ",
+      "suggested_action": "UPDATE EXISTING",
+      "title": "HB0042: Abortion - As introduced, prohibits an organization that uses the mail, an express company, or a common carrier to deliver an article, thing, or drug designed, adapted, or intended to produce an elective abortion from operating in t",
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0042&ga=115"
     },
     "tn-ga:114:HB0061": {
@@ -1616,6 +1641,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-17T18:23:03+00:00",
+  "updated_at": "2026-12-18T18:04:43+00:00",
   "version": 1
 }
