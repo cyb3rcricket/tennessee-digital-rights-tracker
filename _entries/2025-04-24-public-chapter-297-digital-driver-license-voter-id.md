@@ -2,7 +2,7 @@
 title: "Tennessee sets privacy rules and voter-ID ban for future digital driver licenses"
 date: 2025-04-24
 event_date: 2025-04-24
-last_reviewed: 2026-12-15
+last_reviewed: 2026-12-17
 status: "Monitoring"
 level: "State"
 category: "online-identity-age-verification"
@@ -23,6 +23,8 @@ tags:
 revision_history:
   - date: 2026-12-15
     note: "Initial publication based on enacted Public Chapter 297 (HB 1316 / SB 1297), adopted Amendment HA0118, Public Chapter 509 of 2015, General Assembly fiscal analyses, and live Tennessee Department of Safety and Homeland Security and Secretary of State pages."
+  - date: 2026-12-17
+    note: "Audit follow-up: clarified carryover § 55-50-306(e) non-consent wording as quoted from Public Chapter 509 without direct 2026 codified verification, trimmed an inference on voter-ID pages and an unsourced public-records statute reference, and re-verified floor vote counts on the Capitol HB 1316 bill page."
 ---
 
 ## Research and legal limitations
@@ -57,7 +59,7 @@ For digital driver licenses and digital photo identification licenses (included 
 - **Geolocation and IP-address ban (Section 8):** Defines `"geolocation data"` to include *"internet protocol addresses or other information that describes the location of a cellular telephone or other type of portable electronic device, computer, computer system, or computer network from which a person accesses the digital driver license system"* (§ 55-50-306(g)(1)(B)). Prohibits both TDOSHS and contracting entities from capturing or retaining geolocation data for the system (§ 55-50-306(g)(3)).
 - **Optional use and anti-coercion (Section 8):** States that a participant is not required to use a digital driver license in lieu of a physical license (§ 55-50-306(i)(1)), and that *"A private or public entity shall not require, or provide preferential service based on, a person's use of a digital driver license in lieu of a physical driver license"* (§ 55-50-306(i)(2)).
 - **Disabling and device removal (Section 8):** Requires TDOSHS to disable, suspend, or terminate digital participation if the physical license is cancelled, revoked, or suspended, or if the device is reported lost or stolen, and requires disabling upon suspension, cancellation, or revocation and removal from the device within 20 days if the physical license is not restored (§ 55-50-306(j)(1)–(2)).
-- **Device-search non-consent (carried over from 2015 Public Chapter 509):** Unamended text in § 55-50-306(e) states that displaying a digital license does not grant a law enforcement officer consent to access any other contents of the electronic device.
+- **Device-search non-consent (carryover rule from 2015 Public Chapter 509):** Carryover non-consent rule, as quoted from Public Chapter 509 of 2015 (2026 codified wording not directly verified): displaying the license in electronic/digital format does not grant a law enforcement officer consent to access any other contents of the electronic device.
 - **No dedicated penalty or audit clause:** Neither Public Chapter 297 nor original Public Chapter 509 includes a criminal penalty, civil fine, audit requirement, or private right of action within § 55-50-306.
 
 ## What officials say
@@ -65,7 +67,7 @@ For digital driver licenses and digital photo identification licenses (included 
 - **TDOSHS live webpage (accessed December 15, 2026):** Under "Mobile Driver's License (mDLs)," TDOSHS states: *"A digital ID on your phone, a secure electronic representation of your physical driver's license is currently not available in Tennessee."*
 - **TDOSHS FY 2023–2024 Annual Report:** Stated that the department was *"having discussions internally about the possibility of Google and Apple providing a mobile driver license for Tennessee citizens"* and that STS participated in a multi-partner effort to explore future deployment.
 - **General Assembly Fiscal Review Committee (February 15 and March 3, 2025):** Stated that TDOSHS was *"currently in the process of building such a system as part of an ongoing Department initiative"* funded through approved and allocated federal ARPA 2021 funds, and estimated no significant fiscal impact.
-- **Tennessee Secretary of State and TDOSHS voter-ID pages:** Both agencies direct in-person voters to present an acceptable federal or Tennessee state government-issued photo ID (such as a Tennessee driver license or TDOSHS photo ID, even if expired). Neither page mentions digital driver licenses, reflecting that no state digital driver license is currently available.
+- **Tennessee Secretary of State and TDOSHS voter-ID pages:** Both agencies direct in-person voters to present an acceptable federal or Tennessee state government-issued photo ID (such as a Tennessee driver license or TDOSHS photo ID, even if expired). Neither page mentions digital driver licenses.
 - **Other state digital credentials:** The State of Tennessee's official **MyTN** app page advertises a digital wallet for Tennessee Alcoholic Beverage Commission (ABC) alcohol server permits and DMV wait-time tools, not digital driver licenses.
 
 Legislative floor and committee debate recordings for HB 1316 were not reviewed in this pass, so sponsor floor explanations of Amendment HA0118 are not included here.
@@ -110,7 +112,7 @@ At the same time, the enacted text leaves meaningful accountability questions op
 - **For voting and everyday ID today:** Continue carrying an acceptable **physical** photo ID. Tennessee does not currently offer a digital driver's license, and Public Chapter 297 bars digital driver licenses and digital photo IDs from being used to vote even if a system launches later.
 - **Participation remains optional:** If TDOSHS launches a digital driver license system in the future, Tennessee law states that residents are not required to use it and that public and private entities may not require it or offer preferential service for it.
 - **Read the primary records:** Review enacted [Public Chapter 297](https://publications.tnsosfiles.com/acts/114/pub/pc0297.pdf), TDOSHS's [Driver License Information](https://www.tn.gov/safety/driver-services/helpful-information/dlinfo.html) page, and the Secretary of State's [Voter ID Requirements](https://sos.tn.gov/elections/voter-id-requirements) guide.
-- **Public records:** Tennessee citizens may submit a Tennessee Public Records Act request to TDOSHS for records of any digital driver license RFP, vendor contract, ARPA expenditure, or privacy policy.
+- **Public records:** Residents may submit a public-records request to TDOSHS where appropriate regarding any digital driver license RFP, vendor contract, ARPA expenditure, or privacy policy.
 - **Individual legal questions:** Consult a qualified attorney or civil-rights organization for legal advice regarding a specific situation.
 
 ## Sources
@@ -132,3 +134,4 @@ At the same time, the enacted text leaves meaningful accountability questions op
 ## Revision history
 
 - **2026-12-15:** Initial publication based on enacted Public Chapter 297 (HB 1316 / SB 1297), adopted Amendment HA0118, Public Chapter 509 of 2015, General Assembly fiscal analyses, and live Tennessee Department of Safety and Homeland Security and Secretary of State pages.
+- **2026-12-17:** Audit follow-up clarifying carryover § 55-50-306(e) non-consent wording (as quoted from Public Chapter 509; 2026 codified wording not directly verified), trimming an inference on voter-ID pages and an unsourced public-records statute reference, and re-verifying floor vote counts from the Capitol HB 1316 bill page.

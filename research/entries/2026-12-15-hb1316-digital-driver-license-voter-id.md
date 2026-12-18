@@ -7,16 +7,16 @@
 | Field | Working value |
 |---|---|
 | Working title | Tennessee Public Chapter 297 (HB 1316): Digital Driver License Privacy Rules and Voter ID Ban |
-| Research status | First-pass primary-source research complete; awaiting human review |
+| Research status | First-pass primary-source research complete; draft entry prepared with `Monitoring` status (awaiting human review) |
 | Date opened | 2026-12-15 |
-| Last updated | 2026-12-15 |
+| Last updated | 2026-12-17 |
 | Researcher / agent | Antigravity (AI research pass for human review) |
 | Related GitHub issue | [#71](https://github.com/cyb3rcricket/tennessee-digital-rights-tracker/issues/71) |
 | Related Tracker entry, if updating | None (new candidate entry) |
 | Jurisdiction | State of Tennessee |
 | Agency / government body | Tennessee General Assembly; Tennessee Department of Safety and Homeland Security (TDOSHS); Tennessee Secretary of State (Division of Elections) |
 | Candidate Tracker category | `online-identity-age-verification` (provisional; secondary relevance to `election-systems-data` and `government-surveillance`) |
-| Candidate Tracker status | `Monitoring` (provisional — law is enacted and in force, while the underlying digital driver license system is not yet deployed; confirm literal schema value before drafting) |
+| Candidate Tracker status | `Monitoring` (selected in draft entry; valid literal schema value in `schemas/entry.schema.json`; earlier pre-drafting pending note superseded, though `Active` remains an editorial alternative for Tommi) |
 | Candidate confidence | `Medium` (provisional — statutory text and current non-deployment are verified from primary records (`High` on law), but internal development status, vendor/procurement details, and post-2025 codification/enforcement details remain unresolved) |
 
 ## Research Question
@@ -235,7 +235,7 @@ Separate **statutory authority** from **operational deployment**:
 ### Provisional Assessment
 
 - Candidate confidence: [ ] High  [x] Medium  [ ] Low
-- Proposed Tracker status: `Monitoring` (enacted statute in force, while implementation/deployment of the digital driver license system remains pending and undocumented in late 2026; `Active` could also be considered if scoped strictly to the statute itself — human editorial call)
+- Proposed Tracker status: `Monitoring` (selected in draft entry `_entries/2025-04-24-public-chapter-297-digital-driver-license-voter-id.md`, superseding the pre-drafting pending note; valid literal value in `schemas/entry.schema.json`; `Active` remains an editorial alternative for Tommi if scoped strictly to the statute itself)
 - Reasoning: Core statutory facts (Public Chapter 297 text, amendments, effective date, voter ID ban, privacy provisions) and current non-deployment of a Tennessee mDL are directly verified from primary Tennessee records. Confidence is `Medium` rather than `High` because TDOSHS's current 2026 development status, vendor/procurement posture, enforcement mechanisms, and direct verification of the 2026 codified T.C.A. remain unresolved.
 
 ### Readiness Checklist
@@ -253,7 +253,7 @@ Separate **statutory authority** from **operational deployment**:
 
 ### Research Outcome
 
-- [x] Ready for Tracker drafting (pending human review and editorial decisions on status `Monitoring` vs. `Active`, plus optional quick check of 2026 codified T.C.A. and sponsor floor statements)
+- [x] Ready for Tracker drafting (draft entry created with `status: "Monitoring"`, superseding the earlier pending status/schema call; awaiting human review on PR #101, with `Monitoring` vs. `Active` preserved for Tommi's confirmation)
 - [ ] More research required
 - [x] Monitor for developments (watch for TDOSHS mDL launch, RFP/vendor award, or 2027 legislation)
 - [ ] Not suitable for publication
@@ -288,7 +288,7 @@ Separate **statutory authority** from **operational deployment**:
 ### Confirmed (Primary Records)
 - **Public Chapter No. 297** (HB 1316 substituted for SB 1297, 114th General Assembly) passed April 10, 2025, was approved by Gov. Bill Lee on April 24, 2025, took effect immediately upon becoming law, and amended T.C.A. § 2-7-112(c)(1) and (3), § 55-50-306, § 55-50-304, and § 55-50-102(22)(D) (`SRC-01`, `SRC-02`).
 - PC 297 prohibits presenting or accepting a digital driver license or digital photo ID license for voting; makes acceptance permissive (`"may be accepted"`); bans participation fees; bars requiring or giving preferential service for digital licenses over physical licenses; caps retention of digital-license usage data at 3 calendar days; limits disclosure to law enforcement in the course of duties, statutorily entitled governmental entities, or court subpoena; bans geolocation data (explicitly including IP addresses) by TDOSHS and contractors; restricts contractor biometric capture to a photograph matched against the driver license photo on file; requires disabling on suspension/revocation/loss with 20-day removal; and includes no criminal penalty, civil fine, audit requirement, or private right of action inside the act (`SRC-01`).
-- Unamended language from Public Chapter 509 of 2015 in T.C.A. § 55-50-306(e) states that displaying a digital license does not grant a law enforcement officer consent to access other contents of the electronic device (`SRC-06`).
+- Carryover non-consent language from Public Chapter 509 of 2015 in T.C.A. § 55-50-306(e) (2026 codified wording not directly verified) states that displaying a digital license does not grant a law enforcement officer consent to access other contents of the electronic device (`SRC-06`).
 - As of December 15, 2026, TDOSHS states on its live Driver License Information page that a mobile/digital driver's license is **currently not available in Tennessee** (`SRC-07`).
 
 ### Disputed or Attributed
@@ -306,6 +306,7 @@ Separate **statutory authority** from **operational deployment**:
 | Load-bearing claim | Source URL | Page/section | Short exact quote |
 |---|---|---|---|
 | HB 1316 (substituted for SB 1297) was enacted as Public Chapter No. 297, passed April 10, 2025, approved April 24, 2025, and took effect upon becoming law. | `https://publications.tnsosfiles.com/acts/114/pub/pc0297.pdf` | p. 1 (header), p. 3 (Sec. 10), p. 4 (signatures) | `"PUBLIC CHAPTER NO. 297"`, `"HOUSE BILL NO. 1316"`, `"Substituted for: Senate Bill No. 1297"`, `"This act takes effect upon becoming a law, the public welfare requiring it."`, `"PASSED: April 10, 2025"`, `"APPROVED this 24th day of April 2025"` |
+| HB 1316 passed the House as amended 83–7 (4 PNV) on April 7, 2025, and passed the Senate 27–1 (3 PNV) on April 10, 2025. | `https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1316&ga=114` | Bill History / Votes (verified 2026-12-17) | `"Passed H., as am., Ayes 83, Nays 7, PNV 4 04/07/2025"` / `"Passed Senate, Ayes 27, Nays 1, PNV 3 04/10/2025"` |
 | PC 297 requires a physical Tennessee driver license or physical photo ID license for voter identification under T.C.A. § 2-7-112(c)(1) and (3). | `https://publications.tnsosfiles.com/acts/114/pub/pc0297.pdf` | p. 1, Sections 1–2 | `"Section 2-7-112(c)(1), is amended by inserting the language \"physical\" immediately preceding the language \"Tennessee driver license\"."` / `"Section 2-7-112(c)(3), is amended by inserting the language \"physical,\" immediately after the language \"A\"."` |
 | PC 297 makes acceptance of a digital driver license permissive (`may be accepted`) and bans presenting or accepting it for voting. | `https://publications.tnsosfiles.com/acts/114/pub/pc0297.pdf` | p. 1, Section 6 (T.C.A. § 55-50-306(e)) | `"which may be accepted as such evidence for identification and other purposes, including upon the request of a law enforcement officer, a seller of alcoholic beverages, or any other person; except, that to verify the person's identification for the purpose of voting, the person shall not present or submit evidence of possession of a valid driver license in a digital format, and a digital driver license must not be accepted as such evidence."` |
 | Neither TDOSHS nor any contracting entity may charge a fee to participate in the digital driver license system. | `https://publications.tnsosfiles.com/acts/114/pub/pc0297.pdf` | p. 1, Section 5 (T.C.A. § 55-50-306(d)) | `"Neither the department nor any entity contracting with the department shall charge a fee to participate in the digital driver license system."` |
