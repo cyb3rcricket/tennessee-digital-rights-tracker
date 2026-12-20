@@ -2,7 +2,7 @@
 title: "Tennessee Public Chapter 647 bars representing AI systems to the public as qualified mental health professionals"
 date: 2026-12-15
 event_date: 2026-07-01
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-19
 status: "Active"
 level: "State"
 category: "government-ai-automation"
@@ -22,6 +22,8 @@ tags:
 revision_history:
   - date: 2026-12-15
     note: "Initial publication based on Public Chapter 647 (SB 1580 / HB 1470), Tennessee General Assembly legislative and fiscal records, TDMHSAS licensing categories, and TACIR 2026 commission records."
+  - date: 2026-12-19
+    note: "Added explicit category scope disclosure: government-ai-automation is the closest available category for a state AI regulation, but Public Chapter 647 regulates private developers/deployers under the Tennessee Consumer Protection Act and involves no government AI system."
   - date: 2026-12-17
     note: "Audit follow-up: documented HTTP 403 on the Secretary of State pc0647.pdf URL during audit re-verification, attributed quoted statutory provisions explicitly to unamended SB 1580 bill text alongside the Capitol bill history, clarified TCPA remedies plus $5,000 civil penalty and non-ban scope, and added SB1580.pdf to sources."
 ---
@@ -29,6 +31,8 @@ revision_history:
 ## Research and legal limitations
 
 This entry provides public-record research and plain-language explanation, not legal or medical advice. During the December 17, 2026 audit pass, the Secretary of State's enacted chapter PDF (`publications.tnsosfiles.com/acts/114/pub/pc0647.pdf`) returned HTTP 403 and could not be directly opened; statutory quotations in this entry therefore rely on the official Capitol bill text (`SB1580.pdf`) together with the official General Assembly bill history showing that SB 1580 passed both chambers without amendment, was signed by the Governor on April 1, 2026, became Public Chapter 647, and took effect July 1, 2026. Direct verification of the published Secretary of State chapter PDF remains an explicit open item. In addition, codified cross-referenced statutes in Tenn. Code Ann. § 33-1-101 ("qualified mental health professional") and § 47-18-109 (Tennessee Consumer Protection Act private-right-of-action provisions) could not be opened because online Tennessee Code mirrors returned HTTP 403 or CAPTCHA challenges during review. Absence of a located public enforcement action or guidance document does not prove that no nonpublic consumer complaints or investigations exist.
+
+**Category scope note:** This entry is categorized under `government-ai-automation` as the closest available category for a state AI regulation. Public Chapter 647 does **not** involve a government AI system, automated government decision, eligibility system, government procurement, or content monitoring. It regulates **private** developers and deployers under the Tennessee Consumer Protection Act of 1977, barring them from advertising or representing an AI system to the public as a qualified mental health professional. No existing Tracker category covers private-sector AI representation rules.
 
 ## What happened?
 
@@ -107,4 +111,5 @@ Public Chapter 647 clarifies an important boundary in Tennessee's AI governance:
 ## Revision history
 
 - **2026-12-15:** Initial publication based on Public Chapter 647 (SB 1580 / HB 1470), Tennessee General Assembly legislative and fiscal records, TDMHSAS licensing categories, and TACIR 2026 commission records.
+- **2026-12-19:** Added explicit category scope disclosure (private-sector AI representation rule under the TCPA; no government AI system), following Tommi's Dec. 18, 2026 decision to keep `government-ai-automation` as the least-bad category.
 - **2026-12-17:** Audit follow-up documenting HTTP 403 on `pc0647.pdf` during audit review, attributing quoted statutory text explicitly to unamended `SB1580.pdf` alongside the Capitol bill history, clarifying TCPA penalties/remedies plus `$5,000`-per-violation civil penalty and non-ban scope, and adding `SB1580.pdf` to sources.
