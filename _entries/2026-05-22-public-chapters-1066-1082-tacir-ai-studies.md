@@ -2,7 +2,7 @@
 title: "Tennessee Public Chapters 1066 and 1082 direct sequential TACIR studies on AI child safety and regulation"
 date: 2026-12-15
 event_date: 2026-05-22
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-20
 status: "Monitoring"
 level: "State"
 category: "government-ai-automation"
@@ -20,6 +20,8 @@ tags:
   - ai-policy
   - legislature
 revision_history:
+  - date: 2026-12-20
+    note: "Added the official December 17 meeting agenda and recording. The child-safety report was listed for review and comment; no final approval is established by the cited records."
   - date: 2026-12-15
     note: "Initial publication based on Public Chapters 1066 and 1082, General Assembly legislative and fiscal records, and TACIR June, September, and December 2026 Commission meeting records."
   - date: 2026-12-17
@@ -81,7 +83,7 @@ At TACIR's September 16, 2026 Commission meeting (documented in the December 202
 ## What remains uncertain?
 
 - **Direct re-inspection of published `pc1066.pdf` and `pc1082.pdf` chapter PDFs:** Both Secretary of State PDFs returned HTTP 403 during the December 17, 2026 audit pass; statutory quotations above were verified from the final adopted Capitol rewrite amendments (`HA1260.pdf`, `SA0654.pdf`, `SA0965.pdf`) and Capitol bill histories.
-- **Outcome of the December 17, 2026 meeting and final vote on Public Chapter 1066:** Whether TACIR commissioners modified, narrowed, or rejected any of the six December 17, 2026 draft recommendations—particularly the statutory duty of care and limited private rights of action—during the December 17 meeting or before final January 2027 approval (no post-meeting minutes or action record had been posted as of late December 17, 2026).
+- **Final approval and revised text (Public Chapter 1066):** The official agenda and meeting recording description list Tab 5 for review and comment, not final approval. The December 20 review did not establish a final vote or identify a published final report. The cited records do not establish which draft recommendations will survive revision. (Sources 12–13, 16–17.)
 - **2027 General Assembly legislative action:** Whether lawmakers in the 115th General Assembly (convening in January 2027) will introduce or pass bills based on TACIR's final Public Chapter 1066 report.
 - **Federal preemption impact on Public Chapter 1082:** Both TACIR research plans note federal executive action seeking to preempt broad state AI rules while carving out child safety; how federal developments will shape TACIR's 2027–2028 regulatory study remains uncertain.
 - **Contents of two inaccessible December 2026 packet PDFs:** `2026Dec_AgendaFINAL.pdf` and `2026Dec_Tab2_Update_Memo.pdf` returned HTTP 403/000 during review.
@@ -119,8 +121,11 @@ Although study-only enactments do not immediately alter residents' rights, Publi
 13. [TACIR Draft Report: AI Chatbots, Risks to Child Safety, and Mitigating Harms (December 2026)](https://www.tn.gov/content/dam/tn/tacir/commission-meetings/2026december/2026Dec_Tab5_AIandChildSafety_DraftReport.pdf)
 14. [Fiscal Review Committee, Fiscal Memorandum FM3046 (SB 1700 / HB 1946)](https://capitol.tn.gov/Bills/114/Fiscal/FM3046.pdf)
 15. [Fiscal Review Committee, Fiscal Memorandum FM3336 (SB 1493 / HB 1455)](https://capitol.tn.gov/Bills/114/Fiscal/FM3336.pdf)
+16. [TACIR — December 17, 2026 Commission meeting agenda, Tab 5](https://capitol.tn.gov/bills/115/scheduledocs/d16dc721-44a1-41e4-8934-c1ce9bd6e877.pdf)
+17. [TACIR — December 17, 2026 Commission meeting recording and agenda description](https://www.youtube.com/watch?v=GoKnPjWiXzE)
 
 ## Revision history
 
+- **2026-12-20:** Added the official December 17 meeting agenda and recording. The child-safety report was listed for review and comment; no final approval is established by the cited records.
 - **2026-12-15:** Initial publication covering sequential TACIR study mandates under Public Chapters 1066 and 1082, including TACIR's June and September 2026 records and December 17, 2026 Draft Report.
 - **2026-12-17:** Audit follow-up documenting HTTP 403 on `pc1066.pdf` and `pc1082.pdf` during audit review, verifying adopted statutory text via Capitol amendments `HA1260.pdf`, `SA0654.pdf`, and `SA0965.pdf`, re-verifying TACIR June 2026 Research Plans (Jan. 2028 target) and Dec. 17 Tab 5 Memo/Draft Report PDFs, correcting SpaceX/xAI panel attribution from official minutes, separating `FM3046` and `FM3336` links, and adjusting confidence to `Medium`.

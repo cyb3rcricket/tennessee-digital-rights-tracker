@@ -2,7 +2,7 @@
 title: "Tennessee law-enforcement groups develop statewide safeguards for license plate reader surveillance"
 date: 2026-08-24
 event_date: 2026-08-20
-last_reviewed: 2026-08-24
+last_reviewed: 2026-12-20
 status: "Monitoring"
 level: "State"
 category: "government-surveillance"
@@ -21,6 +21,8 @@ tags:
   - flock-safety
   - government-contracts
 revision_history:
+  - date: 2026-12-20
+    note: "Added Sullivan County’s documented August 20 nonrenewal resolution and distinguished a scheduled Anderson County hearing from any verified contract outcome."
   - date: 2026-08-24
     note: "Initial publication based on the TSA/TACP joint initiative, TBI's first-party ALPR statement, Tennessee law and right-of-way requirements, Flock transparency pages, statewide procurement records, and current vendor documentation."
 ---
@@ -116,6 +118,12 @@ The same material identifies the main user categories as **Safety, Correction, a
 This establishes a statewide Motorola ALPR procurement pathway. It does **not** establish that TBI purchases or uses Motorola/Vigilant ALPR through that contract. A targeted public-source search did not locate a TBI purchase order, invoice, account record, or usage report under SWC 450.
 
 That is a negative public-source finding, not proof that no direct or indirect TBI access exists.
+
+### Local response: Sullivan and Anderson counties
+
+On August 20, 2026, the Sullivan County Commission approved amended Resolution 2026-08-10 (18 yes, 1 no, 2 abstentions, 3 absent). The adopted text states the commission’s intention not to renew Flock camera service. The minutes show the commission struck the proposed conditions after that statement; the resolution’s background identifies January 2027 as the renewal date. It does not establish that the contract was subsequently terminated or that cameras stopped operating. (Source 19.)
+
+Separately, *Tennessee Lookout* reported on September 8, 2026 that an Anderson County public hearing on the cameras was scheduled for later that month. The scheduling report does not establish the hearing’s outcome or the current contract status. (Source 20.)
 
 ## What officials say
 
@@ -251,6 +259,12 @@ The most defensible current conclusion is:
 
 18. [Electronic Frontier Foundation — Automatic License Plate Readers overview](https://www.eff.org/pages/automated-license-plate-readers-alpr)
 
+### Local records and reporting
+
+19. [Sullivan County Commission — August 20, 2026 minutes, Item 12 and amended Resolution 2026-08-10 (PDF pages 63–64)](https://sullivancountyclerktn.com/wp-content/uploads/2026/08/August-20-2026-Minutes.pdf#page=63)
+20. [Tennessee Lookout — September 8, 2026 reporting on local Flock debates and the scheduled Anderson County hearing](https://tennesseelookout.com/2026/09/08/flock-cameras-divide-governments-citizens-over-privacy-as-some-end-their-contracts/)
+
 ## Revision history
 
+- **2026-12-20:** Added Sullivan County’s documented August 20 nonrenewal resolution and distinguished a scheduled Anderson County hearing from any verified contract outcome.
 - **2026-08-24:** Initial publication. Documented the TSA/TACP statewide policy initiative, TBI's current public safeguard statement, confirmed agency-specific Flock sharing to TBI, Tennessee's retention/confidentiality/right-of-way framework, the statewide Motorola contract, and unresolved questions about TBI's internal policy and network scope.
