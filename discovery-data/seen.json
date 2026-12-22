@@ -350,6 +350,12 @@
       "last_seen": "2026-09-05T16:16:09+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:a19462ccf26f3244c31b": {
+      "candidate_id": "lookout:2f50405abcf990604b17",
+      "first_seen": "2026-12-22T19:55:04+00:00",
+      "last_seen": "2026-12-22T19:55:04+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:a31bce97b192dc75fdd8": {
       "candidate_id": "tn-ag-news:pr26-48",
       "first_seen": "2026-10-26T19:14:45+00:00",
@@ -624,6 +630,19 @@
       "suggested_action": "WATCH",
       "title": "Abortion could return to Supreme Court, this time with a focus on women\u2019s health",
       "url": "https://tennesseelookout.com/2026/08/23/repub/abortion-could-return-to-supreme-court-this-time-with-a-focus-on-womens-health"
+    },
+    "lookout:2f50405abcf990604b17": {
+      "candidate_id": "lookout:2f50405abcf990604b17",
+      "composite": 0.67,
+      "content_fingerprint": "a19462ccf26f3244c31b",
+      "first_seen": "2026-12-22T19:55:04+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-22T19:55:04+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "Appeals court dismisses free speech suit by pro-Palestinian protestors at University of Tennessee",
+      "url": "https://tennesseelookout.com/2026/12/22/appeals-court-dismisses-free-speech-suit-by-pro-palestinian-protestors-at-university-of-tennessee"
     },
     "lookout:39f7e3d28a179d3d583c": {
       "candidate_id": "lookout:39f7e3d28a179d3d583c",
@@ -1679,6 +1698,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-21T21:40:02+00:00",
+  "updated_at": "2026-12-22T19:55:04+00:00",
   "version": 1
 }
