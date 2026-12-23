@@ -56,6 +56,12 @@
       "last_seen": "2026-09-08T17:14:29+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:0ac6308b775c5efbb04c": {
+      "candidate_id": "lookout:548337757f9830d35fa7",
+      "first_seen": "2026-12-23T19:36:07+00:00",
+      "last_seen": "2026-12-23T19:36:07+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:0d2e3b90fa02556117d3": {
       "candidate_id": "lookout:d7dc1190007ee6a7a864",
       "first_seen": "2026-09-24T17:51:45+00:00",
@@ -236,6 +242,12 @@
       "last_seen": "2026-09-06T16:15:25+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:6bccfd52540609f35b32": {
+      "candidate_id": "tn-ag-news:pr26-54",
+      "first_seen": "2026-12-23T19:36:16+00:00",
+      "last_seen": "2026-12-23T19:36:16+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:6bfa31c35e8267e1b72f": {
       "candidate_id": "tn-ga:114:HB0001",
       "first_seen": "2026-11-17T21:44:54+00:00",
@@ -354,6 +366,12 @@
       "candidate_id": "lookout:2f50405abcf990604b17",
       "first_seen": "2026-12-22T19:55:04+00:00",
       "last_seen": "2026-12-22T19:55:04+00:00",
+      "status": "fingerprint-alias"
+    },
+    "fp:a2e13a89070746723cee": {
+      "candidate_id": "tn-ag-news:pr26-55",
+      "first_seen": "2026-12-23T19:36:12+00:00",
+      "last_seen": "2026-12-23T19:36:12+00:00",
       "status": "fingerprint-alias"
     },
     "fp:a31bce97b192dc75fdd8": {
@@ -735,6 +753,19 @@
       "title": "New Lux Computer in Oak Ridge to tackle medical, materials, nuclear research and more",
       "url": "https://tennesseelookout.com/2026/12/21/new-lux-computer-in-oak-ridge-to-tackle-medical-materials-nuclear-research-and-more"
     },
+    "lookout:548337757f9830d35fa7": {
+      "candidate_id": "lookout:548337757f9830d35fa7",
+      "composite": 0.32,
+      "content_fingerprint": "0ac6308b775c5efbb04c",
+      "first_seen": "2026-12-23T19:36:07+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-23T19:36:07+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "Commentary: Tennessee Christian extremists send tidings of discomfort and no joy",
+      "url": "https://tennesseelookout.com/2026/12/23/tennessee-christian-extremists-send-tidings-of-discomfort-and-no-joy"
+    },
     "lookout:55728b3d51a97801ebe1": {
       "candidate_id": "lookout:55728b3d51a97801ebe1",
       "composite": 0.6,
@@ -1085,6 +1116,32 @@
       "suggested_action": "NEW ENTRY",
       "title": "Tennessee Attorney General Fights to Protect Children and Consumers in Character.AI Bankruptcy",
       "url": "https://www.tn.gov/attorneygeneral/news/2026/10/23/pr26-48.html"
+    },
+    "tn-ag-news:pr26-54": {
+      "candidate_id": "tn-ag-news:pr26-54",
+      "composite": 0.665,
+      "content_fingerprint": "6bccfd52540609f35b32",
+      "first_seen": "2026-12-23T19:36:16+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-23T19:36:16+00:00",
+      "source_id": "attorney-general",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "TDCI, AG Warn Consumers About the Rise of Licensed Professional Impersonator Scams",
+      "url": "https://www.tn.gov/attorneygeneral/news/2026/12/22/pr26-54.html"
+    },
+    "tn-ag-news:pr26-55": {
+      "candidate_id": "tn-ag-news:pr26-55",
+      "composite": 0.9,
+      "content_fingerprint": "a2e13a89070746723cee",
+      "first_seen": "2026-12-23T19:36:12+00:00",
+      "issue_number": 112,
+      "last_seen": "2026-12-23T19:36:12+00:00",
+      "source_id": "attorney-general",
+      "status": "issue-created",
+      "suggested_action": "UPDATE EXISTING",
+      "title": "Tennessee Attorney General Jonathan Skrmetti Announces Consumer Privacy and AI Safety Protections in Character.AI Sale",
+      "url": "https://www.tn.gov/attorneygeneral/news/2026/12/22/pr26-55.html"
     },
     "tn-ag-op:opinion-no-26-06": {
       "candidate_id": "tn-ag-op:opinion-no-26-06",
@@ -1698,6 +1755,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-22T19:55:04+00:00",
+  "updated_at": "2026-12-23T19:36:16+00:00",
   "version": 1
 }
