@@ -500,6 +500,12 @@
       "last_seen": "2026-11-05T20:38:36+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:e13bfc41a1b8309e8982": {
+      "candidate_id": "lookout:bca81ec2edef8af9938f",
+      "first_seen": "2026-12-30T20:12:33+00:00",
+      "last_seen": "2026-12-30T20:12:33+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:e15b2c008e3db6a2a92c": {
       "candidate_id": "lookout:ccdcd48b641d151ecfab",
       "first_seen": "2026-09-26T17:07:54+00:00",
@@ -908,6 +914,19 @@
       "suggested_action": "WATCH",
       "title": "Beset by cyberattacks, \u2018outgunned\u2019 states brace for an AI crisis",
       "url": "https://tennesseelookout.com/2026/12/16/repub/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis"
+    },
+    "lookout:bca81ec2edef8af9938f": {
+      "candidate_id": "lookout:bca81ec2edef8af9938f",
+      "composite": 0.19,
+      "content_fingerprint": "e13bfc41a1b8309e8982",
+      "first_seen": "2026-12-30T20:12:33+00:00",
+      "issue_number": null,
+      "last_seen": "2026-12-30T20:12:33+00:00",
+      "source_id": "lookout",
+      "status": "below-threshold",
+      "suggested_action": "WATCH",
+      "title": "Insurance executives seek to block records request that would reveal names, salaries",
+      "url": "https://tennesseelookout.com/2026/12/30/insurance-executives-seek-to-block-records-request-that-would-reveal-names-salaries"
     },
     "lookout:c68bd5e562ed0bbef2a5": {
       "candidate_id": "lookout:c68bd5e562ed0bbef2a5",
@@ -1755,6 +1774,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-29T20:45:49+00:00",
+  "updated_at": "2026-12-30T20:12:33+00:00",
   "version": 1
 }
