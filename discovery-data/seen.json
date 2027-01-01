@@ -68,6 +68,12 @@
       "last_seen": "2026-09-24T17:51:45+00:00",
       "status": "fingerprint-alias"
     },
+    "fp:0eec7ca269a206530b5a": {
+      "candidate_id": "tn-ag-news:pr26-55",
+      "first_seen": "2027-01-01T20:50:20+00:00",
+      "last_seen": "2027-01-01T20:50:20+00:00",
+      "status": "fingerprint-alias"
+    },
     "fp:0f844ce208e31b8c1608": {
       "candidate_id": "tn-ga:114:HB1843",
       "first_seen": "2026-09-05T16:17:17+00:00",
@@ -370,8 +376,8 @@
     },
     "fp:a2e13a89070746723cee": {
       "candidate_id": "tn-ag-news:pr26-55",
-      "first_seen": "2026-12-23T19:36:12+00:00",
-      "last_seen": "2026-12-23T19:36:12+00:00",
+      "first_seen": "2027-01-01T20:50:20+00:00",
+      "last_seen": "2027-01-01T20:50:20+00:00",
       "status": "fingerprint-alias"
     },
     "fp:a31bce97b192dc75fdd8": {
@@ -1155,9 +1161,9 @@
       "content_fingerprint": "a2e13a89070746723cee",
       "first_seen": "2026-12-23T19:36:12+00:00",
       "issue_number": 112,
-      "last_seen": "2026-12-23T19:36:12+00:00",
+      "last_seen": "2027-01-01T20:50:20+00:00",
       "source_id": "attorney-general",
-      "status": "issue-created",
+      "status": "duplicate-issue",
       "suggested_action": "UPDATE EXISTING",
       "title": "Tennessee Attorney General Jonathan Skrmetti Announces Consumer Privacy and AI Safety Protections in Character.AI Sale",
       "url": "https://www.tn.gov/attorneygeneral/news/2026/12/22/pr26-55.html"
@@ -1774,6 +1780,6 @@
       "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2618&ga=114"
     }
   },
-  "updated_at": "2026-12-31T20:30:27+00:00",
+  "updated_at": "2027-01-01T20:50:20+00:00",
   "version": 1
 }
