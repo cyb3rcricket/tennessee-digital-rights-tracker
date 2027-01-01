@@ -2,7 +2,7 @@
 title: "Tennessee joins Meta settlement on youth safety and privacy"
 date: 2026-12-20
 event_date: 2026-08-26
-last_reviewed: 2026-12-20
+last_reviewed: 2027-01-01
 status: "Monitoring"
 level: "Multi-level"
 category: "online-identity-age-verification"
@@ -21,6 +21,8 @@ tags:
   - privacy
   - courts
 revision_history:
+  - date: 2027-01-01
+    note: "Added the Dec. 30, 2026 Snap settlement cross-reference: the California Attorney General's release states the Snap settlement moves the states closer to triggering the Meta settlement's additional payments and more stringent injunctive terms."
   - date: 2026-12-20
     note: "Initial publication based on the entered federal consent judgment, the filed settlement agreement, and attributed government and Meta statements."
 ---
@@ -58,6 +60,7 @@ The sources cited here do not establish whether the measures reduce harm or how 
 
 - The exact terms and docket entry of any separate Tennessee Chancery Court judgment were not independently inspected for this update. (Sources 2, 5.)
 - Actual Tennessee receipts and spending, whether the contingent payment conditions are met, and whether the announced rollout reaches individual Tennessee accounts remain unverified. (Sources 2–4, 6.)
+- **Contingent-term movement (Dec. 30, 2026):** Announcing the multistate Snap Inc. settlement, the California Attorney General stated that it "moves the states closer toward triggering additional payments and more stringent injunctive terms under the Meta settlement," which take effect when the country's largest social media platforms are all subject to similar injunctive terms or analogous legal requirements. This is a coalition statement about direction, not a determination that the trigger has been met. (Source 7.)
 
 ## Who may be affected?
 
@@ -80,7 +83,9 @@ Age assurance can change what information a platform uses to classify accounts a
 4. [District of Columbia Attorney General — August 26, 2026 announcement and explanation of the payment contingency](https://oag.dc.gov/release/attorney-general-schwalb-announces-meta-will-pay)
 5. [Tennessee appellate public case history — M2025-00155-COA-R9-CV, identifying trial-court case 23-1364-IV](https://pch.tncourts.gov/CaseDetails.aspx?Number=True&id=91407)
 6. [Meta — December 2026 rollout announcement for Instagram and Facebook](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/)
+7. [California Attorney General — Snap settlement announcement, including the Meta settlement contingent-term statement (December 30, 2026)](https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues)
 
 ## Revision history
 
+- **2027-01-01:** Added the Dec. 30, 2026 Snap settlement cross-reference (Source 7) to the contingent-payment discussion.
 - **2026-12-20:** Initial publication based on the signed federal judgment, filed agreement, and attributed state and company statements.
