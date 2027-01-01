@@ -2,7 +2,7 @@
 title: "Tennessee law-enforcement groups develop statewide safeguards for license plate reader surveillance"
 date: 2026-08-24
 event_date: 2026-08-20
-last_reviewed: 2026-12-20
+last_reviewed: 2027-01-01
 status: "Monitoring"
 level: "State"
 category: "government-surveillance"
@@ -21,6 +21,8 @@ tags:
   - flock-safety
   - government-contracts
 revision_history:
+  - date: 2027-01-01
+    note: "Flock audit-log retention update: in a Dec. 29, 2026 update to its retention post, Flock Safety moved the permanent purge of pre-2025 LPR and video audit logs from Jan. 1, 2027 to Feb. 1, 2027, citing slower-than-expected Bulk Audit Export downloads. Verified firsthand on Flock's blog."
   - date: 2026-12-20
     note: "Added Sullivan County’s documented August 20 nonrenewal resolution and distinguished a scheduled Anderson County hearing from any verified contract outcome."
   - date: 2026-08-24
@@ -96,6 +98,8 @@ Flock's public law-enforcement documentation says each user has an individual au
 Flock also says its ALPR search interface now requires an **Offense Type** for every search, including searches of an agency's own cameras, Statewide Lookup, and National Lookup. Search Reason can provide additional detail, and agencies can configure requirements around that field.
 
 Those are current vendor-level controls. They do not reveal TBI's internal policy, user roster, account roles, or audit frequency.
+
+**Audit-log retention change (Dec. 29, 2026):** Flock Safety updated its audit-log retention post on December 29, 2026 to move the permanent deletion of LPR and video audit logs predating the start of its two-year retention period from January 1, 2027 to **February 1, 2027** — logs predating February 1, 2025 will be permanently purged on February 1, 2027 and on a rolling basis thereafter. Flock cited slower-than-expected download times with its Bulk Audit Export tool. Agencies that want older audit logs therefore have until February 1, 2027 to export them. (Source 21.)
 
 ### Documented TBI access to local Flock data
 
@@ -254,6 +258,7 @@ The most defensible current conclusion is:
 15. [Flock Safety — Law Enforcement Data Access](https://www.flocksafety.com/trust/law-enforcement-access)
 16. [Flock Safety — Offense Type Dropdown and ALPR search audits](https://www.flocksafety.com/blog/offense-type-dropdown-a-simpler-more-accurate-audit)
 17. [Flock Safety — statement on network sharing and National Lookup](https://www.flocksafety.com/blog/statement-network-sharing-use-cases-federal-cooperation)
+21. [Flock Safety — Updating LPR and Video Audit Log Retention (published Dec. 16, 2026; updated Dec. 29, 2026: purge of pre-Feb. 1, 2025 audit logs moved to Feb. 1, 2027)](https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention)
 
 ### Civil-liberties context
 
@@ -266,5 +271,6 @@ The most defensible current conclusion is:
 
 ## Revision history
 
+- **2027-01-01:** Flock audit-log retention update — Flock's Dec. 29, 2026 update moves the permanent purge of pre-2025 LPR and video audit logs from Jan. 1, 2027 to Feb. 1, 2027 (Bulk Audit Export download times). Verified firsthand on Flock's blog.
 - **2026-12-20:** Added Sullivan County’s documented August 20 nonrenewal resolution and distinguished a scheduled Anderson County hearing from any verified contract outcome.
 - **2026-08-24:** Initial publication. Documented the TSA/TACP statewide policy initiative, TBI's current public safeguard statement, confirmed agency-specific Flock sharing to TBI, Tennessee's retention/confidentiality/right-of-way framework, the statewide Motorola contract, and unresolved questions about TBI's internal policy and network scope.
